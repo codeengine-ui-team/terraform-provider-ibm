@@ -43,7 +43,7 @@ You can specify the following arguments for this resource.
 * `project_id` - (Required, Forces new resource, String) The ID of the project.
   * Constraints: The maximum length is `36` characters. The minimum length is `36` characters. The value must match regular expression `/^[0-9a-z]{8}-[0-9a-z]{4}-[0-9a-z]{4}-[0-9a-z]{4}-[0-9a-z]{12}$/`.
 * `type` - (Required, Forces new resource, String) Specify the type of the allowed outbound destination. Allowed types are: `cidr_block` and `private_path_service_gateway`.
-  * Constraints: The default value is `cidr_block`. Allowable values are: `cidr_block`, `private_path_service_gateway`. The value must match regular expression `/^(cidr_block|private_path_service_gateway)$/`.
+  * Constraints: The default value is `cidr_block`. Allowable values are: `cidr_block`, `private_path_service_gateway`, `cloud_service_gateway`. The value must match regular expression `/^(cidr_block|private_path_service_gateway|cloud_service_gateway)$/`.
 
 ## Attribute Reference
 

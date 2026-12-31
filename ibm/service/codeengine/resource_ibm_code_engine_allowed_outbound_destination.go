@@ -177,8 +177,8 @@ func ResourceIbmCodeEngineAllowedOutboundDestinationValidator() *validate.Resour
 			ValidateFunctionIdentifier: validate.ValidateAllowedStringValue,
 			Type:                       validate.TypeString,
 			Required:                   true,
-			AllowedValues:              "cidr_block, private_path_service_gateway",
-			Regexp:                     `^(cidr_block|private_path_service_gateway)$`,
+			AllowedValues:              "cidr_block, cloud_service_gateway, private_path_service_gateway",
+			Regexp:                     `^(cidr_block|private_path_service_gateway|cloud_service_gateway)$`,
 		},
 		validate.ValidateSchema{
 			Identifier:                 "cidr_block",

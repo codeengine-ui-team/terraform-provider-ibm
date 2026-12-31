@@ -59,5 +59,5 @@ Nested schema for **status_details**:
 	* `reason` - (String) Optional information to provide more context in case of a 'failed' or 'deploying' status.
 	  * Constraints: Allowable values are: `ready`, `private_path_crn_invalid`, `private_path_not_in_same_region`, `private_path_not_in_same_account_family`, `private_path_not_found`, `private_path_not_published`, `private_path_connection_already_exists`, `private_path_connection_approval_denied`, `private_path_connection_approval_pending`, `deploying`, `failed`.
 * `type` - (Forces new resource, String) Specify the type of the allowed outbound destination. Allowed types are: `cidr_block` and `private_path_service_gateway`.
-  * Constraints: The default value is `cidr_block`. Allowable values are: `cidr_block`, `private_path_service_gateway`. The value must match regular expression `/^(cidr_block|private_path_service_gateway)$/`.
+  * Constraints: The default value is `cidr_block`. Allowable values are: `cidr_block`, `private_path_service_gateway`, `cloud_service_gateway`. The value must match regular expression `/^(cidr_block|private_path_service_gateway|cloud_service_gateway)$/`.
 
